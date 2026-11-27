@@ -1,0 +1,35 @@
+{
+  "name": "9M2PJU Mod LoRa APRS Tracker (LilyGO T-Beam 1W ESP32-S3 SX1262 (16MB + GPS + OLED))",
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "name": "ttgo-t-beam-1W",
+      "chipFamily": "ESP32-S3",
+      "variants": [
+        "ttgo-t-beam-1W"
+      ],
+      "parts": [
+        {
+          "offset": 0,
+          "path": "firmware/ttgo-t-beam-1W/bootloader.bin"
+        },
+        {
+          "offset": 32768,
+          "path": "firmware/ttgo-t-beam-1W/partitions.bin"
+        },
+        {
+          "offset": 57344,
+          "path": "firmware/shared/boot_app0.bin"
+        },
+        {
+          "offset": 65536,
+          "path": "firmware/ttgo-t-beam-1W/firmware.bin"
+        },
+        {
+          "offset": 13172736,
+          "path": "firmware/shared/spiffs-default_16MB.bin"
+        }
+      ]
+    }
+  ]
+}

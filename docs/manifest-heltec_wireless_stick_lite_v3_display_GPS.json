@@ -1,0 +1,35 @@
+{
+  "name": "9M2PJU Mod LoRa APRS Tracker (Heltec Wireless Stick Lite V3 (Ext Display + GPS))",
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "name": "heltec_wireless_stick_lite_v3_display_GPS",
+      "chipFamily": "ESP32-S3",
+      "variants": [
+        "heltec_wireless_stick_lite_v3_display_GPS"
+      ],
+      "parts": [
+        {
+          "offset": 0,
+          "path": "firmware/heltec_wireless_stick_lite_v3_display_GPS/bootloader.bin"
+        },
+        {
+          "offset": 32768,
+          "path": "firmware/heltec_wireless_stick_lite_v3_display_GPS/partitions.bin"
+        },
+        {
+          "offset": 57344,
+          "path": "firmware/shared/boot_app0.bin"
+        },
+        {
+          "offset": 65536,
+          "path": "firmware/heltec_wireless_stick_lite_v3_display_GPS/firmware.bin"
+        },
+        {
+          "offset": 3211264,
+          "path": "firmware/shared/spiffs-huge_app.bin"
+        }
+      ]
+    }
+  ]
+}

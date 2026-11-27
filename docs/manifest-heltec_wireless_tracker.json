@@ -1,0 +1,35 @@
+{
+  "name": "9M2PJU Mod LoRa APRS Tracker (Heltec Wireless Tracker (ESP32-S3 + ST7735 TFT + GPS))",
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "name": "heltec_wireless_tracker",
+      "chipFamily": "ESP32-S3",
+      "variants": [
+        "heltec_wireless_tracker"
+      ],
+      "parts": [
+        {
+          "offset": 0,
+          "path": "firmware/heltec_wireless_tracker/bootloader.bin"
+        },
+        {
+          "offset": 32768,
+          "path": "firmware/heltec_wireless_tracker/partitions.bin"
+        },
+        {
+          "offset": 57344,
+          "path": "firmware/shared/boot_app0.bin"
+        },
+        {
+          "offset": 65536,
+          "path": "firmware/heltec_wireless_tracker/firmware.bin"
+        },
+        {
+          "offset": 3211264,
+          "path": "firmware/shared/spiffs-huge_app.bin"
+        }
+      ]
+    }
+  ]
+}

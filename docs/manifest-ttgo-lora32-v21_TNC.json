@@ -1,0 +1,35 @@
+{
+  "name": "9M2PJU Mod LoRa APRS Tracker (LilyGO LoRa32 v2.1_1.6 SX1278 433 MHz (TNC + OLED))",
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "name": "ttgo-lora32-v21_TNC",
+      "chipFamily": "ESP32",
+      "variants": [
+        "ttgo-lora32-v21_TNC"
+      ],
+      "parts": [
+        {
+          "offset": 4096,
+          "path": "firmware/ttgo-lora32-v21_TNC/bootloader.bin"
+        },
+        {
+          "offset": 32768,
+          "path": "firmware/ttgo-lora32-v21_TNC/partitions.bin"
+        },
+        {
+          "offset": 57344,
+          "path": "firmware/shared/boot_app0.bin"
+        },
+        {
+          "offset": 65536,
+          "path": "firmware/ttgo-lora32-v21_TNC/firmware.bin"
+        },
+        {
+          "offset": 3211264,
+          "path": "firmware/shared/spiffs-huge_app.bin"
+        }
+      ]
+    }
+  ]
+}

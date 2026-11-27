@@ -1,0 +1,35 @@
+{
+  "name": "9M2PJU Mod LoRa APRS Tracker (ESP32-C3 SuperMini DIY SX1276 915 MHz (GPS + OLED))",
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "name": "ESP32C3_SuperMini_DIY_LoRa_915_SX1276_GPS",
+      "chipFamily": "ESP32-C3",
+      "variants": [
+        "ESP32C3_SuperMini_DIY_LoRa_915_SX1276_GPS"
+      ],
+      "parts": [
+        {
+          "offset": 0,
+          "path": "firmware/ESP32C3_SuperMini_DIY_LoRa_915_SX1276_GPS/bootloader.bin"
+        },
+        {
+          "offset": 32768,
+          "path": "firmware/ESP32C3_SuperMini_DIY_LoRa_915_SX1276_GPS/partitions.bin"
+        },
+        {
+          "offset": 57344,
+          "path": "firmware/shared/boot_app0.bin"
+        },
+        {
+          "offset": 65536,
+          "path": "firmware/ESP32C3_SuperMini_DIY_LoRa_915_SX1276_GPS/firmware.bin"
+        },
+        {
+          "offset": 3211264,
+          "path": "firmware/shared/spiffs-huge_app.bin"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "9M2PJU Mod LoRa APRS Tracker (Heltec WiFi LoRa 32 V3 (TNC + OLED))",
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "name": "heltec_wifi_lora_32_V3_TNC",
+      "chipFamily": "ESP32-S3",
+      "variants": [
+        "heltec_wifi_lora_32_V3_TNC"
+      ],
+      "parts": [
+        {
+          "offset": 0,
+          "path": "firmware/heltec_wifi_lora_32_V3_TNC/bootloader.bin"
+        },
+        {
+          "offset": 32768,
+          "path": "firmware/heltec_wifi_lora_32_V3_TNC/partitions.bin"
+        },
+        {
+          "offset": 57344,
+          "path": "firmware/shared/boot_app0.bin"
+        },
+        {
+          "offset": 65536,
+          "path": "firmware/heltec_wifi_lora_32_V3_TNC/firmware.bin"
+        },
+        {
+          "offset": 3211264,
+          "path": "firmware/shared/spiffs-huge_app.bin"
+        }
+      ]
+    }
+  ]
+}

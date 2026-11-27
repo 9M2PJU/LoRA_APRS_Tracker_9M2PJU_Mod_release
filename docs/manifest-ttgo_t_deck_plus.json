@@ -1,0 +1,35 @@
+{
+  "name": "9M2PJU Mod LoRa APRS Tracker (LilyGO T-Deck Plus (ESP32-S3 + TFT + Keyboard + GPS))",
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "name": "ttgo_t_deck_plus",
+      "chipFamily": "ESP32-S3",
+      "variants": [
+        "ttgo_t_deck_plus"
+      ],
+      "parts": [
+        {
+          "offset": 0,
+          "path": "firmware/ttgo_t_deck_plus/bootloader.bin"
+        },
+        {
+          "offset": 32768,
+          "path": "firmware/ttgo_t_deck_plus/partitions.bin"
+        },
+        {
+          "offset": 57344,
+          "path": "firmware/shared/boot_app0.bin"
+        },
+        {
+          "offset": 65536,
+          "path": "firmware/ttgo_t_deck_plus/firmware.bin"
+        },
+        {
+          "offset": 3211264,
+          "path": "firmware/shared/spiffs-huge_app.bin"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "9M2PJU Mod LoRa APRS Tracker (Heltec HT-CT62 ESP32-C3 (GPS + OLED))",
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "name": "heltec_ht-ct62_GPS",
+      "chipFamily": "ESP32-C3",
+      "variants": [
+        "heltec_ht-ct62_GPS"
+      ],
+      "parts": [
+        {
+          "offset": 0,
+          "path": "firmware/heltec_ht-ct62_GPS/bootloader.bin"
+        },
+        {
+          "offset": 32768,
+          "path": "firmware/heltec_ht-ct62_GPS/partitions.bin"
+        },
+        {
+          "offset": 57344,
+          "path": "firmware/shared/boot_app0.bin"
+        },
+        {
+          "offset": 65536,
+          "path": "firmware/heltec_ht-ct62_GPS/firmware.bin"
+        },
+        {
+          "offset": 3211264,
+          "path": "firmware/shared/spiffs-huge_app.bin"
+        }
+      ]
+    }
+  ]
+}

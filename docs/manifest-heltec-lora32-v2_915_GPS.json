@@ -1,0 +1,35 @@
+{
+  "name": "9M2PJU Mod LoRa APRS Tracker (Heltec LoRa 32 V2 915 MHz (GPS + OLED))",
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "name": "heltec-lora32-v2_915_GPS",
+      "chipFamily": "ESP32",
+      "variants": [
+        "heltec-lora32-v2_915_GPS"
+      ],
+      "parts": [
+        {
+          "offset": 4096,
+          "path": "firmware/heltec-lora32-v2_915_GPS/bootloader.bin"
+        },
+        {
+          "offset": 32768,
+          "path": "firmware/heltec-lora32-v2_915_GPS/partitions.bin"
+        },
+        {
+          "offset": 57344,
+          "path": "firmware/shared/boot_app0.bin"
+        },
+        {
+          "offset": 65536,
+          "path": "firmware/heltec-lora32-v2_915_GPS/firmware.bin"
+        },
+        {
+          "offset": 3211264,
+          "path": "firmware/shared/spiffs-huge_app.bin"
+        }
+      ]
+    }
+  ]
+}

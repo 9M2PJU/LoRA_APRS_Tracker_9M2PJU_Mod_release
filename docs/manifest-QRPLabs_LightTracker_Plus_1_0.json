@@ -1,0 +1,35 @@
+{
+  "name": "9M2PJU Mod LoRa APRS Tracker (QRP Labs LightTracker Plus 1.0 (ESP32-S3 + SX1268))",
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "name": "QRPLabs_LightTracker_Plus_1_0",
+      "chipFamily": "ESP32-S3",
+      "variants": [
+        "QRPLabs_LightTracker_Plus_1_0"
+      ],
+      "parts": [
+        {
+          "offset": 0,
+          "path": "firmware/QRPLabs_LightTracker_Plus_1_0/bootloader.bin"
+        },
+        {
+          "offset": 32768,
+          "path": "firmware/QRPLabs_LightTracker_Plus_1_0/partitions.bin"
+        },
+        {
+          "offset": 57344,
+          "path": "firmware/shared/boot_app0.bin"
+        },
+        {
+          "offset": 65536,
+          "path": "firmware/QRPLabs_LightTracker_Plus_1_0/firmware.bin"
+        },
+        {
+          "offset": 3211264,
+          "path": "firmware/shared/spiffs-huge_app.bin"
+        }
+      ]
+    }
+  ]
+}

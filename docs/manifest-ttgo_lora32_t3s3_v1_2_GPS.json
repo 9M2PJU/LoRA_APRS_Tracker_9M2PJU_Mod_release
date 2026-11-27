@@ -1,0 +1,35 @@
+{
+  "name": "9M2PJU Mod LoRa APRS Tracker (LilyGO T3S3 v1.2 ESP32-S3 SX1262 (4MB + GPS + OLED))",
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "name": "ttgo_lora32_t3s3_v1_2_GPS",
+      "chipFamily": "ESP32-S3",
+      "variants": [
+        "ttgo_lora32_t3s3_v1_2_GPS"
+      ],
+      "parts": [
+        {
+          "offset": 0,
+          "path": "firmware/ttgo_lora32_t3s3_v1_2_GPS/bootloader.bin"
+        },
+        {
+          "offset": 32768,
+          "path": "firmware/ttgo_lora32_t3s3_v1_2_GPS/partitions.bin"
+        },
+        {
+          "offset": 57344,
+          "path": "firmware/shared/boot_app0.bin"
+        },
+        {
+          "offset": 65536,
+          "path": "firmware/ttgo_lora32_t3s3_v1_2_GPS/firmware.bin"
+        },
+        {
+          "offset": 3211264,
+          "path": "firmware/shared/spiffs-huge_app.bin"
+        }
+      ]
+    }
+  ]
+}

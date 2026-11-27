@@ -1,0 +1,35 @@
+{
+  "name": "9M2PJU Mod LoRa APRS Tracker (OE5HWN MeshCom E22-400M30S (SX1268 + GPS))",
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "name": "OE5HWN_MeshCom",
+      "chipFamily": "ESP32",
+      "variants": [
+        "OE5HWN_MeshCom"
+      ],
+      "parts": [
+        {
+          "offset": 4096,
+          "path": "firmware/OE5HWN_MeshCom/bootloader.bin"
+        },
+        {
+          "offset": 32768,
+          "path": "firmware/OE5HWN_MeshCom/partitions.bin"
+        },
+        {
+          "offset": 57344,
+          "path": "firmware/shared/boot_app0.bin"
+        },
+        {
+          "offset": 65536,
+          "path": "firmware/OE5HWN_MeshCom/firmware.bin"
+        },
+        {
+          "offset": 3211264,
+          "path": "firmware/shared/spiffs-huge_app.bin"
+        }
+      ]
+    }
+  ]
+}

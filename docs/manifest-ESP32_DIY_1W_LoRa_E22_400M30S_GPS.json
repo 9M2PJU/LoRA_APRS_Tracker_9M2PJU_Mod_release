@@ -1,0 +1,35 @@
+{
+  "name": "9M2PJU Mod LoRa APRS Tracker (ESP32 DIY 1W E22-400M30S SX1268 433 MHz (GPS + OLED))",
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "name": "ESP32_DIY_1W_LoRa_E22_400M30S_GPS",
+      "chipFamily": "ESP32",
+      "variants": [
+        "ESP32_DIY_1W_LoRa_E22_400M30S_GPS"
+      ],
+      "parts": [
+        {
+          "offset": 4096,
+          "path": "firmware/ESP32_DIY_1W_LoRa_E22_400M30S_GPS/bootloader.bin"
+        },
+        {
+          "offset": 32768,
+          "path": "firmware/ESP32_DIY_1W_LoRa_E22_400M30S_GPS/partitions.bin"
+        },
+        {
+          "offset": 57344,
+          "path": "firmware/shared/boot_app0.bin"
+        },
+        {
+          "offset": 65536,
+          "path": "firmware/ESP32_DIY_1W_LoRa_E22_400M30S_GPS/firmware.bin"
+        },
+        {
+          "offset": 3211264,
+          "path": "firmware/shared/spiffs-huge_app.bin"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "9M2PJU Mod LoRa APRS Tracker (LilyGO T-Beam 2m BPF 144-148 MHz (16MB + AXP2101 + GPS))",
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "name": "ttgo-t-beam-BPF",
+      "chipFamily": "ESP32-S3",
+      "variants": [
+        "ttgo-t-beam-BPF"
+      ],
+      "parts": [
+        {
+          "offset": 0,
+          "path": "firmware/ttgo-t-beam-BPF/bootloader.bin"
+        },
+        {
+          "offset": 32768,
+          "path": "firmware/ttgo-t-beam-BPF/partitions.bin"
+        },
+        {
+          "offset": 57344,
+          "path": "firmware/shared/boot_app0.bin"
+        },
+        {
+          "offset": 65536,
+          "path": "firmware/ttgo-t-beam-BPF/firmware.bin"
+        },
+        {
+          "offset": 13172736,
+          "path": "firmware/shared/spiffs-default_16MB.bin"
+        }
+      ]
+    }
+  ]
+}
