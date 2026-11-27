@@ -40,7 +40,7 @@
       "name": "9M2PJU Mod LoRa APRS Tracker",
       "operatingSystem": "ESP32",
       "applicationCategory": "Firmware",
-      "softwareVersion": "v2.0",
+      "softwareVersion": "4.0.2-9M2PJU",
       "url": "https://lora.hamradio.my/",
       "downloadUrl": "https://lora.hamradio.my/",
       "description": "ESP32 LoRa APRS tracker firmware for the Heltec Wireless Tracker board. Forked from CA2RXU's LoRa APRS Tracker and tuned for Malaysian use cases with smart beaconing presets for hiking/SOTA, motorcycle, and car. Supports APRS messaging, Winlink, BLN bulletins, SOTA/POTA reports, and APRSMY Sunday Net check-in.",
@@ -61,6 +61,7 @@
         "BLN bulletin reception with 500 km distance filter",
         "SOTA and POTA spot/alert reports via APRS Bot",
         "APRSMY Sunday Net check-in",
+        "GPS NMEA forwarding over Bluetooth/BLE",
         "LoRa 433.400 MHz (Malaysia)",
         "Heltec Wireless Tracker (ESP32-S3 + ST7735 TFT)"
       ]
@@ -257,7 +258,7 @@
             <div class="device-label">Heltec Wireless Tracker (ESP32-S3 + ST7735 TFT)</div>
             <div class="install-btn-wrapper">
                 <esp-web-install-button
-                    manifest="manifest-heltec-wireless-tracker.json?v=23">
+                    manifest="manifest-heltec-wireless-tracker.json?v=24">
                     <button slot="activate">INSTALL</button>
                 </esp-web-install-button>
             </div>
@@ -331,6 +332,7 @@
                 <li><strong>SOTA &amp; POTA</strong> spots and alerts (Reports menu)</li>
                 <li><strong>HF Prop Report</strong> - HF propagation conditions from 9M2PJU-4 bot (Reports menu)</li>
                 <li><strong>Bulletins (BLN)</strong> - receive &amp; store APRS broadcast bulletins with 500 km filter + dedup, separate view + on/off toggle (Messages &amp; Configuration menus)</li>
+                <li><strong>GPS NMEA over Bluetooth</strong> - optional toggle to stream raw NMEA sentences to your phone app (Web Admin UI)</li>
                 <li>Centered text on all screens</li>
                 <li>Navy blue header bar with yellow text</li>
                 <li>Cyan menu items, yellow selection indicator</li>
